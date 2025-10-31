@@ -18,4 +18,4 @@ App : https://app.moqups.com/eJqH8Jm1AEUwnlE6q6akuP0qJt0Ijut2/view/page/aa139bd5
 
 ChatBot : https://cdn.botpress.cloud/webchat/v2.2/shareable.html?configUrl=https://files.bpcontent.cloud/2024/11/30/06/20241130061417-1C8N5L3N.json
 
-ML MODEL : https://dplearn.streamlit.app/
+
